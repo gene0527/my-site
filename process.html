@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>製作流程｜互動媒體作品集</title>
+<meta name="description" content="互動媒體作品的製作流程與學習紀錄：企劃、設計、開發、除錯與上線檢查，含改版與除錯筆記。">
+<meta property="og:title" content="製作流程｜互動媒體作品集">
+<meta property="og:description" content="從企劃、設計、開發到上線檢查的完整製作紀錄。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="作品集標誌"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7cff"/><stop offset="1" stop-color="#ff8a4c"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#lg)"/><path d="M19 15l15 9-15 9z" fill="#fff"/></svg>
+      <span>互動媒體作品集<small>INTERACTIVE MEDIA PORTFOLIO</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="works.html">作品列表</a></li>
+      <li><a href="process.html" aria-current="page">製作流程</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>製作流程與學習紀錄</h2>
+        <p>每件作品都經過企劃、設計、開發、檢查四個階段。點下方分頁，看每個階段實際做了什麼、遇到什麼問題。</p>
+      </div>
+
+      <div class="tabs" role="tablist" aria-label="製作階段">
+        <button class="tab-btn" type="button" role="tab" data-tab="plan" aria-selected="true">企劃與設計</button>
+        <button class="tab-btn" type="button" role="tab" data-tab="build" aria-selected="false">開發與互動</button>
+        <button class="tab-btn" type="button" role="tab" data-tab="debug" aria-selected="false">除錯與上線</button>
+      </div>
+
+      <div class="tab-panel" data-panel="plan">
+        <h3>企劃與設計</h3>
+        <ul class="timeline">
+          <li><strong>先定義使用者任務</strong><span>作品集的訪客要在短時間內看懂「這個人會什麼、做過什麼」，所以首頁先放精選作品與技能，細節再進子頁。</span></li>
+          <li><strong>用 AI 工具產出首頁初稿</strong><span>以提示詞描述版面與配色方向，取得第一版設計，再判斷哪些保留、哪些重做。</span></li>
+          <li><strong>第二次改版</strong><span>把初稿匯入編輯器後，改配色層級、卡片間距與字體大小，讓資訊層級更清楚；改版前後對照保留在 design-v1.html。</span></li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" data-panel="build" hidden>
+        <h3>開發與互動</h3>
+        <ul class="timeline">
+          <li><strong>版面：Grid + 媒體查詢</strong><span>作品卡片桌機三欄、平板兩欄、手機一欄；導覽列在小螢幕收成漢堡選單。</span></li>
+          <li><strong>互動：篩選、分頁、計數</strong><span>作品頁用分類按鈕即時篩選卡片；流程頁用分頁切換階段；統計數字捲動到可見範圍才播放計數動畫。</span></li>
+          <li><strong>無外部相依</strong><span>全站只用原生 HTML、CSS、JavaScript 與 inline SVG，不載入外部字體或函式庫，上線後開啟速度穩定。</span></li>
+        </ul>
+      </div>
+
+      <div class="tab-panel" data-panel="debug" hidden>
+        <h3>除錯與上線</h3>
+        <ul class="timeline">
+          <li><strong>連結與路徑檢查</strong><span>逐頁掃描內部連結與資源路徑，確認每個 href 都指向存在的檔案，避免上線後出現死連結。</span></li>
+          <li><strong>JavaScript 語法驗證</strong><span>用 Node 檢查 script.js 語法，並在瀏覽器實際點擊選單、篩選與分頁，確認互動行為正確。</span></li>
+          <li><strong>手機版檢查</strong><span>用裝置模擬檢查 640px 以下版面：選單可開合、卡片不溢出、按鈕點擊範圍足夠。</span></li>
+          <li><strong>部署</strong><span>檔案上傳 GitHub 後開啟 GitHub Pages，以公開網址驗證三頁都能正常開啟。</span></li>
+        </ul>
+      </div>
+
+      <div class="stats">
+        <div class="stat"><b data-count="6">0</b><span>件作品</span></div>
+        <div class="stat"><b data-count="3">0</b><span>個頁面</span></div>
+        <div class="stat"><b data-count="5">0</b><span>個 JS 互動</span></div>
+      </div>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span><strong>互動媒體作品集</strong>　INTERACTIVE MEDIA PORTFOLIO</span>
+    <span>多媒體遊戲發展與應用系 · 課程作品展示</span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,101 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>作品列表｜互動媒體作品集</title>
+<meta name="description" content="互動媒體作品列表：網頁設計、互動程式與視覺設計作品，可依分類篩選瀏覽。">
+<meta property="og:title" content="作品列表｜互動媒體作品集">
+<meta property="og:description" content="網頁設計、互動程式與視覺設計作品，可依分類篩選。">
+<meta property="og:type" content="website">
+<meta property="og:locale" content="zh_TW">
+<link rel="stylesheet" href="styles.css">
+</head>
+<body>
+<header class="site-header">
+  <div class="wrap nav">
+    <a class="brand" href="index.html">
+      <svg class="brand-mark" viewBox="0 0 48 48" role="img" aria-label="作品集標誌"><defs><linearGradient id="lg" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7cff"/><stop offset="1" stop-color="#ff8a4c"/></linearGradient></defs><rect x="3" y="3" width="42" height="42" rx="12" fill="url(#lg)"/><path d="M19 15l15 9-15 9z" fill="#fff"/></svg>
+      <span>互動媒體作品集<small>INTERACTIVE MEDIA PORTFOLIO</small></span>
+    </a>
+    <button class="menu-btn" type="button" aria-label="開啟選單" aria-expanded="false"><span></span><span></span><span></span></button>
+    <ul class="nav-links">
+      <li><a href="index.html">首頁</a></li>
+      <li><a href="works.html" aria-current="page">作品列表</a></li>
+      <li><a href="process.html">製作流程</a></li>
+    </ul>
+  </div>
+</header>
+
+<main>
+  <section>
+    <div class="wrap">
+      <div class="section-head">
+        <h2>作品列表</h2>
+        <p>依分類篩選作品。每件作品都記錄使用的技術與學到的重點，製作過程整理在流程頁。</p>
+      </div>
+
+      <div class="filter-row" role="group" aria-label="作品分類篩選">
+        <button class="filter-btn" type="button" data-filter="all" aria-pressed="true">全部</button>
+        <button class="filter-btn" type="button" data-filter="web" aria-pressed="false">網頁設計</button>
+        <button class="filter-btn" type="button" data-filter="interactive" aria-pressed="false">互動程式</button>
+        <button class="filter-btn" type="button" data-filter="visual" aria-pressed="false">視覺設計</button>
+      </div>
+
+      <div class="grid">
+        <article class="card work-card" data-category="web">
+          <div class="thumb"><svg viewBox="0 0 400 220" role="img" aria-label="響應式網站示意"><defs><linearGradient id="w1" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#4f7cff"/><stop offset="1" stop-color="#7a5cff"/></linearGradient></defs><rect width="400" height="220" fill="url(#w1)"/><rect x="46" y="36" width="220" height="148" rx="12" fill="#fff" opacity=".92"/><rect x="66" y="56" width="120" height="14" rx="7" fill="#4f7cff"/><rect x="66" y="84" width="180" height="10" rx="5" fill="#c9d6f5"/><rect x="66" y="134" width="84" height="28" rx="14" fill="#ff8a4c"/><rect x="288" y="66" width="66" height="118" rx="12" fill="#0b1020"/><rect x="300" y="104" width="42" height="34" rx="6" fill="#22c3aa"/></svg></div>
+          <h3>響應式作品集網站</h3>
+          <p>主頁加兩個子頁，含分類篩選、漢堡選單與分頁互動；用媒體查詢讓版面在桌機、平板、手機自動重排。</p>
+          <p class="meta"><span class="tag">網頁設計</span> HTML / CSS / JavaScript</p>
+        </article>
+
+        <article class="card work-card" data-category="interactive">
+          <div class="thumb"><svg viewBox="0 0 400 220" role="img" aria-label="互動小遊戲示意"><defs><linearGradient id="w2" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0d7a68"/><stop offset="1" stop-color="#22c3aa"/></linearGradient></defs><rect width="400" height="220" fill="url(#w2)"/><circle cx="110" cy="70" r="26" fill="#fff" opacity=".9"/><rect x="40" y="168" width="320" height="14" rx="7" fill="#0b1020" opacity=".55"/><rect x="170" y="118" width="60" height="50" rx="10" fill="#ffb37e"/><circle cx="188" cy="140" r="6" fill="#0b1020"/><circle cx="212" cy="140" r="6" fill="#0b1020"/></svg></div>
+          <h3>點擊計時小遊戲原型</h3>
+          <p>限時點擊得分的輕量遊戲，練習計時器、計分狀態與結束結算畫面的流程設計。</p>
+          <p class="meta"><span class="tag teal">互動程式</span> JavaScript</p>
+        </article>
+
+        <article class="card work-card" data-category="visual">
+          <div class="thumb"><svg viewBox="0 0 400 220" role="img" aria-label="視覺識別示意"><defs><linearGradient id="w3" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#ff8a4c"/><stop offset="1" stop-color="#ff5c7a"/></linearGradient></defs><rect width="400" height="220" fill="url(#w3)"/><circle cx="140" cy="110" r="58" fill="#fff"/><path d="M122 84l44 26-44 26z" fill="#ff8a4c"/><rect x="226" y="72" width="118" height="16" rx="8" fill="#fff"/><rect x="226" y="100" width="88" height="12" rx="6" fill="#fff" opacity=".7"/></svg></div>
+          <h3>視覺識別與介面設計</h3>
+          <p>標誌、配色、字體層級與按鈕元件的整套規劃，讓不同頁面看起來是同一個作品。</p>
+          <p class="meta"><span class="tag orange">視覺設計</span> UI / 配色</p>
+        </article>
+
+        <article class="card work-card" data-category="web">
+          <div class="thumb"><svg viewBox="0 0 400 220" role="img" aria-label="單頁活動網站示意"><defs><linearGradient id="w4" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#17203a"/><stop offset="1" stop-color="#4f7cff"/></linearGradient></defs><rect width="400" height="220" fill="url(#w4)"/><rect x="60" y="44" width="280" height="20" rx="10" fill="#fff"/><rect x="110" y="80" width="180" height="12" rx="6" fill="#fff" opacity=".55"/><rect x="150" y="118" width="100" height="34" rx="17" fill="#ff8a4c"/><circle cx="86" cy="170" r="16" fill="#22c3aa"/><circle cx="200" cy="178" r="12" fill="#7aa5ff"/><circle cx="314" cy="168" r="18" fill="#ffb37e"/></svg></div>
+          <h3>單頁活動宣傳網站</h3>
+          <p>以捲動敘事呈現活動資訊的單頁網站，練習資訊層級與行動呼籲按鈕的位置安排。</p>
+          <p class="meta"><span class="tag">網頁設計</span> HTML / CSS</p>
+        </article>
+
+        <article class="card work-card" data-category="interactive">
+          <div class="thumb"><svg viewBox="0 0 400 220" role="img" aria-label="互動測驗介面示意"><defs><linearGradient id="w5" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#7a5cff"/><stop offset="1" stop-color="#4f7cff"/></linearGradient></defs><rect width="400" height="220" fill="url(#w5)"/><rect x="70" y="36" width="260" height="148" rx="14" fill="#fff"/><rect x="94" y="58" width="180" height="14" rx="7" fill="#17203a"/><rect x="94" y="92" width="212" height="26" rx="13" fill="#e8efff"/><rect x="94" y="128" width="212" height="26" rx="13" fill="#dff7f2"/><circle cx="112" cy="141" r="7" fill="#22c3aa"/></svg></div>
+          <h3>互動測驗介面</h3>
+          <p>選擇題測驗的互動介面，含進度顯示、即時回饋與結果頁，練習表單狀態與流程控制。</p>
+          <p class="meta"><span class="tag teal">互動程式</span> JavaScript</p>
+        </article>
+
+        <article class="card work-card" data-category="visual">
+          <div class="thumb"><svg viewBox="0 0 400 220" role="img" aria-label="遊戲介面設計示意"><defs><linearGradient id="w6" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0b1020"/><stop offset="1" stop-color="#0d7a68"/></linearGradient></defs><rect width="400" height="220" fill="url(#w6)"/><rect x="36" y="30" width="150" height="16" rx="8" fill="#22c3aa"/><rect x="36" y="56" width="110" height="10" rx="5" fill="#fff" opacity=".5"/><circle cx="320" cy="150" r="38" fill="none" stroke="#fff" stroke-width="6" opacity=".8"/><circle cx="320" cy="150" r="10" fill="#ffb37e"/><rect x="36" y="168" width="90" height="26" rx="13" fill="#ff8a4c"/></svg></div>
+          <h3>遊戲 HUD 介面設計</h3>
+          <p>血量條、小地圖與技能按鈕的遊戲介面規劃，練習在不遮擋畫面的前提下呈現關鍵資訊。</p>
+          <p class="meta"><span class="tag orange">視覺設計</span> 遊戲 UI</p>
+        </article>
+      </div>
+      <p class="empty-note">這個分類目前沒有作品。</p>
+    </div>
+  </section>
+</main>
+
+<footer class="site-footer">
+  <div class="wrap">
+    <span><strong>互動媒體作品集</strong>　INTERACTIVE MEDIA PORTFOLIO</span>
+    <span>多媒體遊戲發展與應用系 · 課程作品展示</span>
+  </div>
+</footer>
+<script src="script.js"></script>
+</body>
+</html>
